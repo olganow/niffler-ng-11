@@ -1,7 +1,6 @@
 package guru.qa.niffler.jupiter;
 
 import org.junit.jupiter.api.extension.BeforeAllCallback;
-import org.junit.jupiter.api.extension.BeforeEachCallback;
 import org.junit.jupiter.api.extension.ExtensionContext;
 
 public interface SuiteExtension extends BeforeAllCallback {
